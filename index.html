@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ecomures Storefront</title>
+    <meta
+      name="description"
+      content="A simple first-version ecommerce storefront built from the launch plan."
+    >
+    <link rel="preload" href="assets/hero-ecomures.png" as="image">
+    <link rel="stylesheet" href="styles.css?v=2">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Ecomures home">
+        <span class="brand-mark">Ec</span>
+        <span>Ecomures</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#shipping">Shipping</a>
+        <a href="#returns">Returns</a>
+      </nav>
+
+      <button class="cart-pill" type="button" data-open-cart>
+        Cart
+        <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">Ec</span>
+          <span>Ecomures</span>
+        </a>
+        <p>Quality everyday essentials delivered to your door.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+    </footer>
+
+    <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
+      <div class="dialog-head">
+        <h2 id="cartTitle">Your cart</h2>
+        <button class="icon-button" type="button" data-close-cart aria-label="Close cart">X</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">0 MAD</strong>
+        </div>
+        <a class="button primary" href="#checkout" data-close-cart>Checkout</a>
+        <a class="button secondary" href="#shop" data-close-cart>Keep shopping</a>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
